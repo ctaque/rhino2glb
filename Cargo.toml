@@ -1,0 +1,17 @@
+[package]
+name = "tds2glb"
+version = "0.1.0"
+edition = "2021"
+description = "Convert Autodesk .3ds models to binary glTF (.glb). Rust port of the 3DS -> GLB path of xslasd/step2glb (Online3DViewer engine)."
+license = "Apache-2.0"
+
+[lib]
+name = "tds2glb"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tds2glb"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "1"

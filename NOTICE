@@ -1,0 +1,7 @@
+tds2glb
+Rust port of the 3DS -> GLB conversion path of xslasd/step2glb
+(https://github.com/xslasd/step2glb, Copyright 2023 xslasd, Apache-2.0),
+itself built on the Online3DViewer engine (https://github.com/kovacsv/Online3DViewer, MIT).
+
+Ported files: engine/import/importer3ds.js, engine/model/modelfinalization.js,
+engine/model/meshbuffer.js, engine/export/exportergltf.js and their geometry helpers.
